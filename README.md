@@ -14,7 +14,7 @@ El cifrado TLS (Transport Layer Security) es lo mismo que SSL pero es una versi�
 - ¿Por qué HTTPS es más seguro?\
 Porque tiene un cifrado de encriptación, tiene la autenticación y tiene la integridad de los datos. Es decir, la información no puede ser modificada durante el tránsito, ya que el navegador detecta estos cambios y bloquea la conexión.
 - Muestra un ejemplo visual (puede ser una captura del candado del navegador):\
-[elht.jpg](https://postimg.cc/NKNHjfH2)
+[![elht.jpg](https://i.postimg.cc/yNKXnD6j/elht.jpg)](https://postimg.cc/NKNHjfH2)
 - ¿Qué sucede si un sitio no usa HTTPS?\
 La información enviada entre el usuario y el servidor no está cifrada, lo que la hace vulnerable a ser interceptada y robada por hackers.
 
